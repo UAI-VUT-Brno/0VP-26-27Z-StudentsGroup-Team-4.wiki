@@ -8,7 +8,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Datum zadání             | 23.9.    | 23.9.    | 8.10.         | 8.10.    |          |          |
 | Datum splnění            | 6.10.    | 7.10     | 9.10.         | 11.10.   |          |          |
-| Deadline                 |          |          |               |          |          |          |
+| Deadline                 | xxx      | xxx      | xxx           | xxx      |          |          |
 | **Rostislav Černý** (TL) | [R], [M] | [R], [M] | [AS], [A], [M]| [R], [M] |          |          |
 | **Vojtěch Felinger**     | [AS], [A]|          | [R]           | [AS], [A]|          |          |
 | **Alexandr Hemala**      | [R]      | [AS], [A]| [R]           |          |          |          |
