@@ -6,7 +6,7 @@
 
 | Člen týmu                | Issue #1 | Issue #2 | Issue #3      | Issue #4 | Issue #5 | Issue #6 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Datum zadání             |          |          |               |          |          |          |
+| Datum zadání             | 23.9.    | 23.9.    |               |          |          |          |
 | Datum splnění            |          |          |               |          |          |          |
 | Deadline                 |          |          |               |          |          |          |
 | **Rostislav Černý** (TL) | [R], [M] | [R], [M] | [AS], [A], [M]| [R], [M] |          |          |
