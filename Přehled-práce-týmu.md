@@ -10,5 +10,5 @@
 | Datum splnění            | 6.10.    | 7.10     | 9.10.         | 11.10.   | 20.10.          |          |
 | Deadline                 | xxx      | xxx      | xxx           | xxx      | 20.10.          | 25.10.   |
 | **Rostislav Černý** (TL) | [R], [M] | [R], [M] | [AS], [A], [M]| [R], [M] | [AS], [A], [M]  | [M], [R] |
-| **Vojtěch Felinger**     | [AS], [A]|          | [R]           | [AS], [A]|                 | [R]      |
-| **Alexandr Hemala**      | [R]      | [AS], [A]| [R]           |          |                 | [AS], [A]|
+| **Vojtěch Felinger**     | [AS], [A]|          | [R]           | [AS], [A]| [R]             | [R]      |
+| **Alexandr Hemala**      | [R]      | [AS], [A]| [R]           |          | [R]             | [AS], [A]|
