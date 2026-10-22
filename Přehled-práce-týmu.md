@@ -5,6 +5,14 @@
 - **[M]** Merger (Provedl merge do hlavní větve)
 
 ### Fáze 1 & 2 (Zadání do 19. 10.)
+**Seznam Issues:**
+* **0VP-T4-01:** Add unit tests for backend
+* **0VP-T4-02:** Add persistent logging of the application activities
+* **0VP-T4-03:** Optimalizace API – Maximální doba odezvy do 500 ms
+* **0VP-T4-04:** Dokumentace API dle standardu OpenAPI
+* **0VP-T4-05:** CI/CD Pipeline Setup with GitHub Actions (.NET / C#)
+*   **0VP-T4-06:** Add weekly recurring task creation
+
 
 | Člen týmu                | Issue #1 | Issue #2 | Issue #3      | Issue #4 | Issue #5        | Issue #6 |
 | :---                     | :---     | :---     | :---          | :---     | :---            | :---     |
@@ -20,7 +28,6 @@
 **Fáze 3 (Zadání z 21. 10. 2026)**
 
 **Seznam nových Issues a Sub-issues:**
-*   **0VP-T4-06:** Add weekly recurring task creation
 *   **0VP-T4-07:** Add automated security scanning locally and in GitHub Actions CI
 *   **0VP-T4-08:** Implement persistent storage to preserve tasks across application runs
 *   **0VP-T4-09:** Enable running multiple instances on localhost for API
