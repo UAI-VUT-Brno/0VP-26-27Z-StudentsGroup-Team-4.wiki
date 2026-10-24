@@ -46,9 +46,9 @@
 | Člen týmu                | #07      | #08      | #09      | #10      | #11      | #13 (Docker) |
 | :---                     | :---     | :---     | :---     | :---     | :---     | :---         |
 | Datum zadání             | 21.10.   | 21.10.   | 21.10.   | 21.10.   | 21.10.   | 21.10.       |
-| Datum splnění            |          |          |          |          |          |              |
+| Datum splnění            |          |          |          | 24.10.   |          |              |
 | Deadline                 | 27.10.   | 27.10.   | 27.10.   | 27.10.   | 27.10.   | 27.10.       |
-| **Rostislav Černý** (TL) | [AS], [A]|          | [AS], [A]|          |          | [AS], [A]    |
+| **Rostislav Černý** (TL) | [AS], [A]|          | [AS], [A]| [R], [M] |          | [AS], [A]    |
 | **Vojtěch Felinger**     |          |          |          | [AS], [A]| [AS], [A]|              |
 | **Alexandr Hemala**      |          | [AS], [A]|          |          |          |              |
 
@@ -57,9 +57,9 @@
 | Člen týmu                | #12-1 (k 06) | #12-2 (k 08) | #12-3 (k 09) | #12-4 (k 10) | #12-5 (k 11) |
 | :---                     | :---         | :---         | :---         | :---         | :---         |
 | Datum zadání             | 21.10.       | 21.10.       | 21.10.       | 21.10.       | 21.10.       |
-| Datum splnění            |              |              |              |              |              |
+| Datum splnění            |              |              |              | 24.10.       |              |
 | Deadline                 | 27.10.       | 27.10.       | 27.10.       | 27.10.       | 27.10.       |
-| **Rostislav Černý** (TL) |              |              | [AS], [A]    |              |              |
+| **Rostislav Černý** (TL) |              |              | [AS], [A]    | [R], [M]     |              |
 | **Vojtěch Felinger**     |              |              |              | [AS], [A]    | [AS], [A]    |
 | **Alexandr Hemala**      | [AS], [A]    | [AS], [A]    |              |              |              |
 
