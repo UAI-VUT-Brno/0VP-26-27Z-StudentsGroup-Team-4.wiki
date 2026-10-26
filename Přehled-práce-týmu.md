@@ -46,10 +46,10 @@
 | Člen týmu                | #07      | #08      | #09      | #10      | #11      | #13 (Docker) |
 | :---                     | :---     | :---     | :---     | :---     | :---     | :---         |
 | Datum zadání             | 21.10.   | 21.10.   | 21.10.   | 21.10.   | 21.10.   | 21.10.       |
-| Datum splnění            |          |          |          | 24.10.   |          |              |
+| Datum splnění            | 25.10.   |          |          | 24.10.   |          |              |
 | Deadline                 | 27.10.   | 27.10.   | 27.10.   | 27.10.   | 27.10.   | 27.10.       |
 | **Rostislav Černý** (TL) | [AS], [A]|          | [AS], [A]| [R], [M] |          | [AS], [A]    |
-| **Vojtěch Felinger**     |          |          |          | [AS], [A]| [AS], [A]|              |
+| **Vojtěch Felinger**     | [R], [M] |          |          | [AS], [A]| [AS], [A]|              |
 | **Alexandr Hemala**      |          | [AS], [A]|          |          |          |              |
 
 **Rozdělení rolí - Testy (Sub-issues pro úkol #12):**
