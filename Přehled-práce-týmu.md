@@ -20,7 +20,7 @@
 | Datum splnění            | 6.10.    | 7.10     | 9.10.         | 11.10.   | 20.10.          |          |
 | Deadline                 | xxx      | xxx      | xxx           | xxx      | 20.10.          | 25.10.   |
 | **Rostislav Černý** (TL) | [R], [M] | [R], [M] | [AS], [A], [M]| [R], [M] | [AS], [A], [M]  | [M], [R] |
-| **Vojtěch Felinger**     | [AS], [A]|          | [R]           | [AS], [A]| [R]             | [R]      |
+| **Vojtěch Felinger**     | [AS], [A]|          | [R]           | [AS], [A]| [R]             |          |
 | **Alexandr Hemala**      | [R]      | [AS], [A]| [R]           |          | [R]             | [AS], [A]|
 
 ---
@@ -48,7 +48,7 @@
 | Datum zadání             | 21.10.   | 21.10.   | 21.10.   | 21.10.   | 21.10.   | 21.10.       |
 | Datum splnění            | 25.10.   |          |          | 24.10.   |          |              |
 | Deadline                 | 27.10.   | 27.10.   | 27.10.   | 27.10.   | 27.10.   | 27.10.       |
-| **Rostislav Černý** (TL) | [AS], [A]|          | [AS], [A]| [R], [M] |          | [AS], [A]    |
+| **Rostislav Černý** (TL) | [AS], [A]|          | [AS], [A]| [R], [M] | [R], [M] | [AS], [A]    |
 | **Vojtěch Felinger**     | [R], [M] |          |          | [AS], [A]| [AS], [A]|              |
 | **Alexandr Hemala**      |          | [AS], [A]|          |          |          |              |
 
@@ -59,7 +59,7 @@
 | Datum zadání             | 21.10.       | 21.10.       | 21.10.       | 21.10.       | 21.10.       |
 | Datum splnění            |              |              |              | 24.10.       |              |
 | Deadline                 | 27.10.       | 27.10.       | 27.10.       | 27.10.       | 27.10.       |
-| **Rostislav Černý** (TL) |              |              | [AS], [A]    | [R], [M]     |              |
+| **Rostislav Černý** (TL) | [R], [M]     |              | [AS], [A]    | [R], [M]     |              |
 | **Vojtěch Felinger**     |              |              |              | [AS], [A]    | [AS], [A]    |
 | **Alexandr Hemala**      | [AS], [A]    | [AS], [A]    |              |              |              |
 
