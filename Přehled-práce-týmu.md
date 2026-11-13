@@ -68,7 +68,7 @@
 
 ---
 
-**Fáze 4 (Zadání z 21.–26. 10. 2026)** ⚠️ *doplnit/ověřit – nejde dohledat přes GitHub web (blokováno pro filtrované výpisy)*
+**Fáze 4 (Zadání z 21.–26. 10. 2026)**
 
 **Seznam nových Issues:**
 
@@ -86,7 +86,7 @@
 
 ---
 
-**Fáze 5 – nové issues (založeno 12. 11. 2026)** ⚠️ *otevřené, zatím bez přiřazení*
+**Fáze 5 – nové issues (založeno 12. 11. 2026)**
 
 **Seznam nových Issues:**
 
